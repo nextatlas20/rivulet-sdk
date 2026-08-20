@@ -4,3 +4,6 @@
 def tumbling_window(events, size):
     """Group events into fixed-size tumbling windows."""
     raise NotImplementedError
+def windowed_aggregate(events, size, reducer):
+    """Aggregate events per window using the supplied reducer."""
+    return [reducer(list(window)) for window in tumbling_window(events, size)]
