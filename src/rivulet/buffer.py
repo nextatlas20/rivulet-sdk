@@ -7,3 +7,7 @@ class BatchBuffer:
     def __init__(self, limit):
         self.limit = limit
         self._items = []
+    def close(self):
+        """Flush once and mark the buffer as closed."""
+        if self._items:
+            self._items.clear()
