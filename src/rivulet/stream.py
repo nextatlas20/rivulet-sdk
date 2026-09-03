@@ -7,3 +7,6 @@ def tumbling_window(events, size):
 def windowed_aggregate(events, size, reducer):
     """Aggregate events per window using the supplied reducer."""
     return [reducer(list(window)) for window in tumbling_window(events, size)]
+def advance_watermarks(checkpoints):
+    """Apply watermark advances for a batch of checkpoints at once."""
+    return max(checkpoints, default=None)
