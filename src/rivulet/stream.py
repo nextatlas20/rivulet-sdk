@@ -10,3 +10,6 @@ def windowed_aggregate(events, size, reducer):
 def advance_watermarks(checkpoints):
     """Apply watermark advances for a batch of checkpoints at once."""
     return max(checkpoints, default=None)
+def window_bounds(index, size):
+    start = index * size
+    return start, start + size
