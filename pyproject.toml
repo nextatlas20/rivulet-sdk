@@ -22,3 +22,5 @@ dev = [
 
 [tool.ruff]
 line-length = 100
+
+# dependency refresh 2026-09
