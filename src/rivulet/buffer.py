@@ -11,3 +11,6 @@ class BatchBuffer:
         """Flush once and mark the buffer as closed."""
         if self._items:
             self._items.clear()
+    def spill(self, path):
+        """Write buffered records to a temporary spill file."""
+        Path(path).write_text("\n".join(map(str, self._items)))
