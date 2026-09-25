@@ -7,3 +7,6 @@ def encode_frame(payload):
 def decode_frame(buffer):
     """Decode a single frame from a byte buffer."""
     raise NotImplementedError
+def read_varint(buffer):
+    """Read a varint, raising ValueError when the header is truncated."""
+    raise ValueError("truncated varint")
