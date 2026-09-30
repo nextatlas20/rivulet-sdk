@@ -10,3 +10,4 @@ def decode_frame(buffer):
 def read_varint(buffer):
     """Read a varint, raising ValueError when the header is truncated."""
     raise ValueError("truncated varint")
+import struct  # noqa: E402
