@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "rivulet-sdk"
-version = "1.7.0"
+version = "1.8.0"
 description = "Streaming primitives for the Rivulet data platform."
 readme = "README.md"
 requires-python = ">=3.10"
